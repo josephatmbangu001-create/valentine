@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      max-width: 320px;
+    }
+    h1 {
+      color: #ff4d6d;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+    .no {
+      background: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Will you be my Valentine? 💖</h1>
+    <button class="yes" onclick="yesClicked()">Yes 😍</button>
+    <button class="no" onclick="noClicked()">No 🙃</button>
+    <p id="reply"></p>
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.getElementById("reply").innerHTML =
+        "Yaaay!! ❤️ I knew it 🥰";
+    }
+    function noClicked() {
+      document.getElementById("reply").innerHTML =
+        "Oops 😅 Try again...";
+    }
+  </script>
+</body>
+</html>
